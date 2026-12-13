@@ -2,13 +2,13 @@
 
 Rule: entry.txt must be a single line of 1-160 characters, spoken by the
 fridge light at 3 a.m. about the leftover being eaten, ending on a turn.
-This version: Mom's cold lasagna leveled with a fork, an 'evening it out'
-excuse, and a sister who counts the layers taking the blame.
+This version: Mom's dumplings eaten by hand so chopsticks won't wake
+anyone, and Dad blamed at breakfast because his snoring covered the crime.
 """
 
 import os
 
-LINE = "3 a.m.: he's leveling Mom's cold lasagna with a fork, mumbling 'just evening it out' — at breakfast he'll blame his sister, who counts the layers."
+LINE = "3 a.m.: he's eating Mom's dumplings by hand, mumbling 'chopsticks would wake everyone' — at breakfast he'll blame Dad, whose snoring covered the whole crime."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 160, f"entry must be 1-160 characters, got {len(LINE)}"
